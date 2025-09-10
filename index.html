@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Angelina — Nail Technician</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <!-- Font Awesome CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-m7Qw0XlG5nU3I+5Xc5cVJ6R6T52iW8Wb/1n6SPrl5Z+7JeY1YfQ1Zq9+8khAHR+N6n9A5khrQtNcvfBS3zF3HQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<link rel="stylesheet" href="css/styles.css" />
+  <meta name="description" content="Nail technician site with WhatsApp booking, gallery, testimonials, prices, payments and policies."/>
+</head>
+<body>
+
+   <!-- ===== Preloader ===== -->
+  <div id="loading">
+    <div class="loader"></div>
+    <div class="loading-text">Polishing...</div>
+  </div>
+
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="logo">💅</span>
+        <span class="brand-name">Angelina | Nail Technician</span>
+      </div>
+      <nav class="nav">
+        <a href="#booking">Book</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#about">About</a>
+        <a href="#pricing">Prices</a>
+        <a href="#payments">Payments</a>
+        <a href="#policies">Policies</a>
+      </nav>
+      <a class="btn btn-peach" href="https://www.instagram.com/luxnailsxang?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i>Instagram</a>
+      <button class="nav-toggle" aria-label="Toggle menu"></button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <h1>Peach-perfect nails. Black-tie finish.</h1>
+        <p>Premium manicures, gel sets, acrylics, and custom art. Book in minutes, glow for weeks.</p>
+        <div class="hero-cta">
+          <a class="btn btn-peach" href="#booking">Book Now</a>
+          <a class="btn btn-outline" href="#gallery">See Gallery</a>
+        </div>
+        <div class="hero-badges">
+          <span>Hygienic</span><span>Long-wear</span><span>Gentle removal</span>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="blob"></div>
+        <img src="css/images/Image.jpg" alt="Nail art showcase" />
+      </div>
+    </div>
+  </section>
+
+  <section id="booking" class="section">
+    <div class="container">
+      <h2 class="section-title">Booking</h2>
+      <p class="section-subtitle">Fill this out — it has every detail your nail tech needs. Your request goes straight to WhatsApp.</p>
+
+      <form id="bookingForm" class="card form-grid" novalidate>
+        <div class="grid-2">
+          <div class="form-field">
+            <label for="fullName">Full Name*</label>
+            <input id="fullName" name="fullName" type="text" required placeholder="Jane Doe"/>
+            <small class="hint">As it appears on WhatsApp</small>
+          </div>
+          <div class="form-field">
+            <label for="whatsAppNumber">WhatsApp Number* (with country code)</label>
+            <input id="whatsAppNumber" name="whatsAppNumber" type="tel" required placeholder="+2348012345678"/>
+            <small class="hint">We’ll reply here</small>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="form-field">
+            <label for="service">Service*</label>
+            <select id="service" name="service" required>
+              <option value="" disabled selected>Select a service</option>
+              <option>Classic Manicure</option>
+              <option>Gel Manicure</option>
+              <option>Acrylic Full Set</option>
+              <option>Gel X / Soft Gel Tips</option>
+              <option>Refill / Infills</option>
+              <option>Nail Art (per nail)</option>
+              <option>Removal Only</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="lengthShape">Length & Shape</label>
+            <select id="lengthShape" name="lengthShape">
+              <option value="" selected>Not sure yet</option>
+              <option>Short – Square</option>
+              <option>Short – Round</option>
+              <option>Medium – Coffin</option>
+              <option>Medium – Almond</option>
+              <option>Long – Coffin</option>
+              <option>Long – Stiletto</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="form-field">
+            <label for="colorPref">Color Preference</label>
+            <input id="colorPref" name="colorPref" type="text" placeholder="e.g., Peach ombré, French tips"/>
+          </div>
+          <div class="form-field">
+            <label for="inspoLink">Inspiration Link (Instagram/Pinterest)</label>
+            <input id="inspoLink" name="inspoLink" type="url" placeholder="https://..."/>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <div class="form-field">
+            <label for="date">Preferred Date*</label>
+            <input id="date" name="date" type="date" required/>
+          </div>
+          <div class="form-field">
+            <label for="time">Preferred Time*</label>
+            <input id="time" name="time" type="time" required/>
+          </div>
+          <div class="form-field">
+            <label for="location">Location</label>
+            <select id="location" name="location">
+              <option>In-studio</option>
+              <option>Home service (within city)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <div class="form-field">
+            <label for="previousSet">Existing Set On Nails?</label>
+            <select id="previousSet" name="previousSet">
+              <option>No</option>
+              <option>Yes – Gel</option>
+              <option>Yes – Acrylic</option>
+              <option>Yes – Builder Gel</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="allergies">Allergies / Sensitivities</label>
+            <input id="allergies" name="allergies" type="text" placeholder="e.g., latex, acrylic monomer"/>
+          </div>
+          <div class="form-field">
+            <label for="paymentMethod">Preferred Payment</label>
+            <select id="paymentMethod" name="paymentMethod">
+              <option>Transfer</option>
+              <option>Cash</option>
+              <option>Card</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="notes">Extra Notes</label>
+          <textarea id="notes" name="notes" rows="3" placeholder="Anything we should know?"></textarea>
+        </div>
+
+        <div class="consents">
+          <label class="checkbox">
+            <input type="checkbox" id="agreePolicy" required />
+            <span>I agree to the <a href="#policies">booking policies</a> and understand deposits are non‑refundable.</span>
+          </label>
+          <label class="checkbox">
+            <input type="checkbox" id="photoConsent" />
+            <span>I consent to photos of my nails being used in the gallery.</span>
+          </label>
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="btn btn-peach">Send to WhatsApp</button>
+          <p class="form-footnote">You’ll be redirected to WhatsApp with all details pre-filled.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section id="gallery" class="section">
+    <div class="container">
+      <h2 class="section-title">Gallery</h2>
+      <div class="scroll-strip">
+        <div class="strip-inner">
+          <!-- Duplicate the images block twice for seamless loop -->
+          <div class="strip-track">
+            <img src="css/images/nail.jpg" alt="Glossy nude set">
+            <img src="css/images/nail1.jpg" alt="Monochrome art">
+            <img src="css/images/nail2.jpg" alt="Abstract tips">
+            <img src="css/images/nail3.jpg" alt="French with twist">
+            <img src="css/images/nail4.jpg" alt="Peach ombré">
+          </div>
+          <div class="strip-track" aria-hidden="true">
+            <img src="css/images/nail5.jpg" alt="">
+            <img src="css/images/nail6]jpg" alt="">
+            <img src="css/images/nail7.jpg" alt="">
+            <img src="css/images/nail8.jpg" alt="">
+            <img src="css/images/nail9.jpg" alt="">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="section">
+    <div class="container">
+      <h2 class="section-title">Testimonials</h2>
+      <div class="testimonials card">
+        <div class="testimonial is-active">
+          <img class="avatar" src="css/images/Image.jpg" alt="Client photo">
+          <p class="quote">“My gel manicure lasted 4 weeks — zero chips. The shape was perfect.”</p>
+          <span class="name">— Amara O.</span>
+        </div>
+        <div class="testimonial">
+          <img class="avatar" src="css/images/LOng genx.jpg" alt="Client photo">
+          <p class="quote">“Clean studio, gentle removal, and the cutest peach tones. 10/10!”</p>
+          <span class="name">— Zainab M.</span>
+        </div>
+        <div class="testimonial">
+          <img class="avatar" src="css/images/nail.jpg" alt="Client photo">
+          <p class="quote">“Booked via WhatsApp so easily. She nailed the inspo pic exactly.”</p>
+          <span class="name">— Tasha K.</span>
+        </div>
+        <div class="dots" role="tablist" aria-label="Testimonials">
+          <button class="dot is-active" aria-label="Slide 1" aria-selected="true"></button>
+          <button class="dot" aria-label="Slide 2"></button>
+          <button class="dot" aria-label="Slide 3"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container about card">
+      <div class="about-copy">
+        <h2 class="section-title">About</h2>
+        <p>Hi, I’m Lux — a certified nail technician passionate about healthy nail prep, long‑wear finishes, and clean designs. I blend art with hygiene, using salon‑grade tools and professional products only.</p>
+        <ul class="checks">
+          <li>Certified, hygienic practice</li>
+          <li>Custom designs & trends</li>
+          <li>Gentle soak-off removal</li>
+        </ul>
+      </div>
+      <div class="about-art">
+        <img src="css/images/name1.jpg" alt="About the nail technician">
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="section">
+    <div class="container">
+      <h2 class="section-title">Prices <span>Gel-X</span></h2>
+      <div class="pricing-grid">
+        <div class="price-card card">
+          <img src="css/images/extra short.jpg" alt="Classic Manicure">
+          <div class="price-body">
+            <h3>Extra Short Gel-X</h3>
+            <p class="amount">$40</p>
+            <a class="btn btn-peach book-btn" data-service="Extra Short Gel-X" href="#">Book on WhatsApp</a>
+          </div>
+        </div>
+        <div class="price-card card">
+          <img src="css/images/Extra-short gen-x.jpg" alt="Gel Manicure">
+          <div class="price-body">
+            <h3>Short Gel-X</h3>
+            <p class="amount">$45</p>
+            <a class="btn btn-peach book-btn" data-service="Short Gel-X" href="#">Book on WhatsApp</a>
+          </div>
+        </div>
+        <div class="price-card card">
+          <img src="css/images/LOng genx.jpg" alt="Acrylic Full Set">
+          <div class="price-body">
+            <h3>Medium Gel-X  </h3>
+            <p class="amount">$50</p>
+            <a class="btn btn-peach book-btn" data-service="Medium Gel-X" href="#">Book on WhatsApp</a>
+          </div>
+        </div>
+        <div class="price-card card">
+          <img src="css/images/Etralong.jpg" alt="Gel X / Soft Gel Tips ">
+          <div class="price-body">
+            <h3>Long Gel-X</h3>
+            <p class="amount">₦25,000</p>
+            <a class="btn btn-peach book-btn" data-service="Long Gel-X" href="#">Book on WhatsApp</a>
+          </div>
+        </div>
+         <div class="price-card card">
+          <img src="css/images/EXTRALONG.jpg" alt="Extra Long ">
+          <div class="price-body">
+            <h3>Extra Long Gel-X</h3>
+            <p class="amount">$60</p>
+            <a class="btn btn-peach book-btn" data-service="Extra Long" href="#">Book on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="payments" class="section">
+    <div class="container">
+      <h2 class="section-title">Payments</h2>
+      <div class="card payment-card">
+        <ul>
+          <li>A non-refundable $10 deposit is required upon booking.</li>
+          <li>No-deposit = No appointment</li>
+          <li>I will give you two hours to send your deposit before making that spot available again </li>
+          <li>The deposit goes towards your set and the remainig balance will have to be paid in cash if for whatever reason you are unable to pay cash, Zelle is the next option available</li>
+          <li>For the deposit please leave the note/memo</li>
+          <li>ZELLE: <strong>***-***-***</strong></li>
+        </ul>
+        <a class="btn btn-outline" href="#booking">Book & Pay Deposit</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="policies" class="section">
+    <div class="container">
+      <h2 class="section-title">Policies</h2>
+      <div class="card policies">
+        <ul>
+          <li>Lateness: 10‑minute grace. After 15 minutes, appointment may be rescheduled with a new deposit.</li>
+          <li>No‑show: Deposit is forfeited.</li>
+          <li>Reschedule: Notify at least 24 hours before your time.</li>
+          <li>Health: Please disclose allergies, infections, or sensitivities.</li>
+          <li>Photos: With your consent, we may photograph your nails for our gallery.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Lux Nails. All rights reserved.</p>
+      <a class="btn btn-peach" href="#booking">Book Now</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
